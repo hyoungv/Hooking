@@ -13,14 +13,13 @@ HookingTest — 실행 안내
  - README.txt         : 이 파일
 
 실행 방법:
- 1. ZIP 파일을 압축 해제합니다.
- 2. bin 폴더로 이동합니다. 
- 3. run_injector.bat 을 더블클릭합니다. 
- 4. TargetApp의 MessageBox가 뜹니다. 메시지 텍스트가 "후킹: 실행 확인"으로 바뀌었는지 확인하세요.
- 5. 같은 폴더의 hook_log.txt 파일을 메모장으로 열어 "Original: HelloWorld!" 와 타임스탬프가 기록되어 있는지 확인하세요.
+ 1. run_injector.bat 을 더블클릭합니다. 
+ 2. TargetApp의 MessageBox가 뜹니다. 메시지 텍스트가 "후킹: 실행 확인"으로 바뀌었는지 확인하세요.
+ 3. 같은 폴더의 hook_log.txt 파일을 메모장으로 열어 "Original: HelloWorld!" 와 타임스탬프가 기록되어 있는지 확인하세요.
 
 주의사항:
  - 이 실습은 교육용이며 Win32(32-bit) 빌드용입니다. 64-bit 환경에서는 x64로 재빌드 필요.
  - 관리자 권한이 필요할 수 있습니다. 에러 발생 시 관리자 권한으로 실행해 보세요.
 - 일부 안티바이러스/EDR 솔루션은 DLL 인젝션을 악성으로 판단할 수 있습니다.
+
 
